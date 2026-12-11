@@ -4,7 +4,13 @@
 
 Markdown + runnable Python, BYO-LLM, local-first workflows, and agent-native x402 purchasing.
 
-[Website](https://theautonomousstack.xyz/?ref=github-readme) · [Free sample](./free-sample/) · [Digest](./DIGEST.json) · [Agent discovery](https://theautonomousstack.xyz/llms.txt) · [OpenAPI](https://theautonomousstack.xyz/openapi.json)
+[Website](https://theautonomousstack.com/?ref=github-readme) · [Free sample](./free-sample/) · [Digest](./DIGEST.json) · [Agent discovery](https://theautonomousstack.com/llms.txt) · [OpenAPI](https://theautonomousstack.com/openapi.json)
+
+## Practical guides
+
+- [How AI agents pay with x402](https://theautonomousstack.com/docs/guides/how-ai-agents-pay-x402.html)
+- [Self-hosted email triage with a local LLM](https://theautonomousstack.com/docs/guides/self-hosted-email-triage-local-llm.html)
+- [Deploy a self-hosted AI agent with Debian and systemd](https://theautonomousstack.com/docs/guides/deploy-self-hosted-ai-agent-debian-systemd.html)
 
 ## Start free
 
@@ -30,7 +36,7 @@ The sample works without an LLM. If a supported CLI is already installed and log
 - x402 payment/discovery documentation;
 - contribution and security guidance.
 
-The paid packs are **not** published in this repository. The full catalog remains available from [theautonomousstack.xyz](https://theautonomousstack.xyz/?ref=github-readme).
+The paid packs are **not** published in this repository. The full catalog remains available from [theautonomousstack.com](https://theautonomousstack.com/?ref=github-readme).
 
 ## Free sample capabilities
 
@@ -78,12 +84,12 @@ See [`docs/x402.md`](./docs/x402.md).
 
 Production exposes public discovery surfaces including:
 
-- `https://theautonomousstack.xyz/llms.txt`
-- `https://theautonomousstack.xyz/api/v1/discover`
-- `https://theautonomousstack.xyz/api/v1/tools/discover`
-- `https://theautonomousstack.xyz/openapi.json`
-- `https://theautonomousstack.xyz/TOOL_MANIFEST.md`
-- `https://theautonomousstack.xyz/INTEGRATE.md`
+- `https://theautonomousstack.com/llms.txt`
+- `https://theautonomousstack.com/api/v1/discover`
+- `https://theautonomousstack.com/api/v1/tools/discover`
+- `https://theautonomousstack.com/openapi.json`
+- `https://theautonomousstack.com/TOOL_MANIFEST.md`
+- `https://theautonomousstack.com/INTEGRATE.md`
 
 See [`docs/discovery.md`](./docs/discovery.md).
 
